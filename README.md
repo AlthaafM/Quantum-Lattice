@@ -116,3 +116,4 @@ Licensed under the Apache License, Version 2.0 — see [LICENSE](LICENSE).
 ## Security
 
 This codebase has gone through careful, methodical internal review — consensus and transaction validation, cryptographic signing, vault encryption, network input handling, and abuse protection — with issues found and fixed before release. See the live explorer's Security & Transparency tab for details and reproducible test vectors.
+
